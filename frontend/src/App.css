@@ -1,0 +1,43 @@
+/* ========================
+   Component-Specific Styles (app.css)
+   ======================== */
+
+/* Full Height Fix */
+html, body {
+  height: 100%;
+  font-family: monospace;
+
+}
+
+/* Centered Content */
+#root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Ensure App content is centered */
+.d-flex.flex-column.align-items-center {
+  width: 100%;
+  max-width: 1400px;
+  padding: 20px;
+}
+
+/* Plans Grid */
+.plan-card {
+  padding: 20px;
+  text-align: center;
+}
+
+.plan-card h3 {
+  margin-bottom: 15px;
+}
+
+/* Membership Plans Layout */
+.membership-plans {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  justify-items: center;
+}
